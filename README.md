@@ -5,7 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/manoch777/manoch777/output/pacman-contribution-graph.svg" alt="Pac-Man Contribution Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/manoch777/manoch777/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/manoch777/manoch777/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man Contribution Graph"
+      src="https://raw.githubusercontent.com/manoch777/manoch777/output/pacman-contribution-graph.svg">
+  </picture>
 </p>
 
 <p align="center">
@@ -15,25 +22,21 @@
 </p>
 
 ## ABOUT ME
-
-I'm exploring Web3, blockchain ecosystems, and open-source communities.  
+I'm exploring Web3, blockchain ecosystems, and open-source communities.
 Focused on research, testnets, airdrops, and community contributions.
 
 ## CURRENT FOCUS
-
 - Web3 & Blockchain Research
 - Testnets and Airdrop Ecosystems
 - Community & Open-Source Contributions
 - Learning new technologies
 
 ## TECH STACK & ECOSYSTEMS
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,python,nodejs,solidity,ethereum,docker,git,github,firebase,supabase,mongodb,postgres&theme=dark" />
 </p>
 
 ## GITHUB STATS
-
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=manoch777&show_icons=true&theme=transparent&title_color=FF3344&icon_color=FF3344&text_color=FFFFFF&border_color=FF3344" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manoch777&layout=compact&theme=transparent&title_color=FF3344&text_color=FFFFFF&border_color=FF3344" />
@@ -44,13 +47,11 @@ Focused on research, testnets, airdrops, and community contributions.
 </p>
 
 ## CONTRIBUTION ACTIVITY
-
 <p align="center">
-  <!-- Contribution animations can be added here -->
+  <!-- Snake animation can be added here -->
 </p>
 
 ## CURRENT MISSION
-
 **Explore. Learn. Contribute. Build.**
 
 <p align="center">
