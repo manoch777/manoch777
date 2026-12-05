@@ -60,10 +60,5 @@ Focused on research, testnets, airdrops, and community contributions.
 ## GITHUB STATS
 
 <p align="center">
-  <img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" />
-  <img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=manoch777&theme=dark&hide_border=true&background=0D1117&ring=FF3344&fire=FF3344&currStreakLabel=FF3344" />
 </p>
