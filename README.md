@@ -60,22 +60,10 @@ Focused on research, testnets, airdrops, and community contributions.
 ## GITHUB STATS
 
 <p align="center">
-  <a href="https://github.com/manoch777">
-    <img src="https://img.shields.io/badge/GitHub-manoch777-FF3344?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
-  </a>
-  <img src="https://img.shields.io/github/followers/manoch777?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=FF3344" />
-  <img src="https://img.shields.io/github/stars/manoch777?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=FF3344" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manoch777&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF3344&icon_color=FF3344&text_color=FFFFFF" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manoch777&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF3344&text_color=FFFFFF" />
 </p>
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=manoch777&show_icons=true&theme=transparent&title_color=FF3344&icon_color=FF3344&text_color=FFFFFF&border_color=FF3344" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manoch777&layout=compact&theme=transparent&title_color=FF3344&text_color=FFFFFF&border_color=FF3344" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=manoch777&theme=dark&ring=FF3344&fire=FF3344&currStreakLabel=FF3344&border=FF3344" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ERRORCRAFT-FF3344?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://streak-stats.demolab.com?user=manoch777&theme=dark&hide_border=true&background=0D1117&ring=FF3344&fire=FF3344&currStreakLabel=FF3344" />
 </p>
