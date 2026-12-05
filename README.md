@@ -57,7 +57,7 @@ Focused on research, testnets, airdrops, and community contributions.
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-## GITHUB STATS
+## Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=manoch777&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=9E9E9E" />
