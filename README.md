@@ -60,8 +60,8 @@ Focused on research, testnets, airdrops, and community contributions.
 ## GITHUB STATS
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manoch777&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF3344&icon_color=FF3344&text_color=FFFFFF" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manoch777&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF3344&text_color=FFFFFF" />
+  <img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" />
+  <img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
 </p>
 
 <p align="center">
