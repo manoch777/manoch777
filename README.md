@@ -60,5 +60,5 @@ Focused on research, testnets, airdrops, and community contributions.
 ## GITHUB STATS
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=manoch777&theme=dark&hide_border=true&background=0D1117&ring=FF3344&fire=FF3344&currStreakLabel=FF3344" />
+  <img src="https://streak-stats.demolab.com?user=manoch777&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=9E9E9E" />
 </p>
