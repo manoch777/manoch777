@@ -1,6 +1,6 @@
  <div align="center">
 
-# 🔴 ErrorCraft
+# 🔴 ERRORCRAFT
 
 ### WEB3 EXPLORER · BLOCKCHAIN ENTHUSIAST · OPEN SOURCE CONTRIBUTOR
 
@@ -50,6 +50,40 @@ My interests include:
 <img src="https://img.shields.io/badge/Markdown-0D1117?style=for-the-badge&logo=markdown&logoColor=FFFFFF" />
 
 </div>
+
+---
+
+## ⚡ CORE TECHNOLOGIES
+
+### 🎨 Frontend Technologies
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap" />
+</p>
+
+### 📱 Mobile Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=flutter,dart,react,firebase,supabase" />
+</p>
+
+### ⚙️ Backend Technologies
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,python,django,flask,fastapi,graphql" />
+</p>
+
+### 🗄️ Databases & Infrastructure
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,kubernetes,aws,azure,gcp,nginx,vercel" />
+</p>
+
+### 🔗 Blockchain & Web3
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=solidity,ethereum,ipfs" />
+</p>
 
 ---
 
